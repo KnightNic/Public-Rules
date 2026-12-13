@@ -280,7 +280,9 @@
           "selected_rules": 3
         },
         {
-          "ruleset": "Rules/Services/Tesla.list",
+          "ruleset": null,
+          "retired_ruleset": "Rules/Services/Tesla.list",
+          "disabled_reason": "The standalone Tesla ruleset was removed from the public snapshot.",
           "selection": "Original service suffixes covered by this upstream suffix set",
           "selected_rules": 2
         },
@@ -310,9 +312,11 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Tesla/Tesla.list",
       "active_rules": 12,
       "source_sha256": "ae77caa54b5da2ff4356f0aea156e2c3a99e54b6bf4dd2a28a8b3af657d5602c",
-      "ruleset": "Rules/Services/Tesla.list",
+      "ruleset": null,
+      "retired_ruleset": "Rules/Services/Tesla.list",
+      "disabled_reason": "The standalone Tesla ruleset was removed from the public snapshot.",
       "selected_rules": 2,
-      "note": "Only the two Tesla CDN suffixes uncovered by both sources are retained."
+      "note": "Previously retained the two Tesla CDN suffixes uncovered by both sources."
     },
     {
       "kind": "DOMAIN-SET",
@@ -548,7 +552,9 @@
       "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/20261212083538/data/tesla",
       "active_rules": 11,
       "source_sha256": "5bd656d62c1642dea0c96597499d53448cf6e749c001d1bc84c7773ddccba158",
-      "ruleset": "Rules/Services/Tesla.list",
+      "ruleset": null,
+      "retired_ruleset": "Rules/Services/Tesla.list",
+      "disabled_reason": "The standalone Tesla ruleset was removed from the public snapshot.",
       "selected_rules": 8
     },
     {
