@@ -1,0 +1,6 @@
+# Origins and licenses: Rules/Upstream.md
+# Supplemental hosts and client matches from blackmatrix7/ios_rule_script (GPL-2.0)
+DOMAIN-SUFFIX,speed.dler.io
+DOMAIN-SUFFIX,speedtest.co
+DOMAIN-KEYWORD,speedtest
+USER-AGENT,SpeedTest*

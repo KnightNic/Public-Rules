@@ -1,0 +1,18 @@
+# Origins and licenses: Rules/Upstream.md
+# SukkaW/Surge Domestic coverage; retain the existing service suffix boundaries.
+DOMAIN-SUFFIX,tesla.com.cn
+DOMAIN-SUFFIX,teslamotors.com.cn
+
+# V2Fly domain-list-community (20261212083538) supplements.
+DOMAIN-SUFFIX,solarcity.com
+DOMAIN-SUFFIX,tesla.com
+DOMAIN-SUFFIX,tesla.services
+DOMAIN-SUFFIX,teslaenergy.services
+DOMAIN-SUFFIX,teslamotors.cn
+DOMAIN-SUFFIX,teslamotors.com
+DOMAIN-SUFFIX,teslazta.net
+DOMAIN-SUFFIX,ts.la
+
+# Existing service domains outside both upstream sets.
+DOMAIN-SUFFIX,tesla-cdn.thron.cn
+DOMAIN-SUFFIX,tesla-cdn.thron.com

@@ -1,0 +1,7 @@
+# Origins and licenses: Rules/Upstream.md
+# SukkaW/Surge (AGPL-3.0): exact download and update hostnames.
+# V2Fly/domain-list-community (MIT): exact clientservices hostname.
+DOMAIN,clientservices.googleapis.com
+DOMAIN,dl.google.com
+DOMAIN,dl.l.google.com
+DOMAIN,update.googleapis.com

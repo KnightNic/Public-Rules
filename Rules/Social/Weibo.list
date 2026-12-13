@@ -1,0 +1,8 @@
+# Origins and licenses: Rules/Upstream.md
+# SukkaW/Surge Domestic.
+DOMAIN-SUFFIX,weibo.cn
+DOMAIN-SUFFIX,weibo.com
+DOMAIN-SUFFIX,weibocdn.com
+
+# Existing compatibility matcher from blackmatrix7/ios_rule_script.
+DOMAIN-KEYWORD,weibo

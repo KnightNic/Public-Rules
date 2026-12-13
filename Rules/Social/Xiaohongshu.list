@@ -1,0 +1,8 @@
+# Origins and licenses: Rules/Upstream.md
+# SukkaW/Surge Domestic.
+DOMAIN-SUFFIX,fengkongcloud.com
+DOMAIN-SUFFIX,xhscdn.com
+DOMAIN-SUFFIX,xiaohongshu.com
+
+# V2Fly domain-list-community (20261212083538) supplements.
+DOMAIN-SUFFIX,xhscdn.net

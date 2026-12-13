@@ -1,0 +1,846 @@
+{
+  "snapshot_date": "2026-12-14",
+  "sources": [
+    {
+      "kind": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/WeChat/WeChat.list",
+      "active_rules": 332,
+      "source_sha256": "01e55617280a7b03db13397fcd2fe4bb3be559f728145fb1fbb054036d75d0bc",
+      "ruleset": "Rules/Social/WeChat.list",
+      "selected_rules": 307,
+      "note": "Only uncovered domains and existing keywords, client matchers and IP/ASN entries are retained."
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/non_ip/neteasemusic.conf",
+      "active_rules": 5,
+      "source_sha256": "07ade2e8ab802aad1d649e8d034304f44e8907bd19f0a3d6b3cd0ce6e076ce57",
+      "ruleset": "Rules/Media/NetEaseMusic.list"
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/BiliBili/BiliBili.list",
+      "active_rules": 133,
+      "source_sha256": "8537129301d5e4040d9f2b2255217458a16c96eef850ec22367352c512bc3988",
+      "ruleset": "Rules/Media/Bilibili.list",
+      "selected_rules": 83,
+      "note": "Uncovered domains and existing client and IP matchers are retained in the split files; legacy path composes both.",
+      "derived_rulesets": [
+        {
+          "ruleset": "Rules/Media/Bilibili-CN.list",
+          "selected_rules": 79
+        },
+        {
+          "ruleset": "Rules/Media/Bilibili-Intl.list",
+          "selected_rules": 4
+        }
+      ]
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Weibo/Weibo.list",
+      "active_rules": 4,
+      "source_sha256": "54f8a08d7f89498f4f5ec29737c0c82feff1c69faadbd0d4722e1cbd72156f75",
+      "ruleset": "Rules/Social/Weibo.list",
+      "selected_rules": 1,
+      "note": "Only the local compatibility matcher is retained."
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/XiaoHongShu/XiaoHongShu.list",
+      "active_rules": 4,
+      "source_sha256": "9fb20e80dc0962cfdf410ffbd72d6bf2a6a0ac0d930951880f98164ff229e8ff",
+      "ruleset": null,
+      "disabled_reason": "Replaced by service-scoped Sukka and V2Fly domain rules."
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/AppStore/AppStore.list",
+      "active_rules": 2,
+      "source_sha256": "245ea6eb4c7fa160824476c937be4f15f3925d83fba1d94bb3b6cc58562feb90",
+      "ruleset": "Rules/Apple/AppStore.list"
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/AppleNews/AppleNews.list",
+      "active_rules": 2,
+      "source_sha256": "ec57625e5b938396b92034c0d71eadbd0c4a1adbff8243f05d8bb97441ad1b26",
+      "ruleset": "Rules/Apple/News.list"
+    },
+    {
+      "kind": "DOMAIN-SET",
+      "url": "https://ruleset.skk.moe/List/domainset/apple_cdn.conf",
+      "active_rules": 160,
+      "source_sha256": "8f3cf3dd85ffd66f0bad07f73bd105ea7f499d5fd2773538beaae399e76a3641",
+      "ruleset": "Rules/Apple/CDN.domains"
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/AppleTV/AppleTV.list",
+      "active_rules": 10,
+      "source_sha256": "1078a83e65a4d65cf754e267c369f667fe4b30937747232f809aa03223148bbd",
+      "ruleset": "Rules/Apple/Apple.list"
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Apple/Apple.list",
+      "active_rules": 56,
+      "source_sha256": "cdfd3d4746541b6a73b129e510b37ed8b77e0b9737270f7fc83448304560ffbd",
+      "ruleset": "Rules/Apple/Apple.list"
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Disney/Disney.list",
+      "active_rules": 175,
+      "source_sha256": "d0cfd6aee89d9d3075aef9dfadd98a2a3c6a2dba487f5091c801d1bcd70e9884",
+      "ruleset": "Rules/Media/Disney/Streaming.list",
+      "selected_rules": 19,
+      "note": "Retained uncovered domains and the existing User-Agent and process rules."
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Netflix/Netflix.list",
+      "active_rules": 1158,
+      "source_sha256": "aa03f015949e8f6f981d90a7d8b1acf7e88472ee48601632bd964b0bb740f8aa",
+      "ruleset": "Rules/Media/Netflix/Streaming.list",
+      "selected_rules": 1133,
+      "note": "Retained uncovered domains and existing non-domain matchers; the Netflix IP entries remain unchanged."
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/GoogleSearch/GoogleSearch.list",
+      "active_rules": 1,
+      "source_sha256": "c35c6a5350ca6b2c1fb15147cc92c23739592dea9715125f767ed9b507878ade",
+      "ruleset": "Rules/Services/GoogleSearch.list"
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Emby/Emby.list",
+      "active_rules": 52,
+      "source_sha256": "48ae40d231b5429ef2c11459dd13b88c5ced78cee4dc964ce4e67291b8d59614",
+      "ruleset": "Rules/Media/Emby.list",
+      "selected_rules": 47,
+      "note": "Retained uncovered domains and unchanged keyword and client matchers."
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/non_ip/stream_us.conf",
+      "active_rules": 53,
+      "source_sha256": "18995ff3d4b8f862951cf1987b16c38c718706b1e33b26a3b0db7ddc4b30b3e8",
+      "ruleset": "Rules/Media/Regions/US.list"
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/non_ip/stream_eu.conf",
+      "active_rules": 11,
+      "source_sha256": "afb05a1551b025867e4cc43529968e8e8c563caff11c8e4d612d2b91171169cb",
+      "ruleset": "Rules/Media/Regions/EU.list"
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/non_ip/stream_jp.conf",
+      "active_rules": 28,
+      "source_sha256": "6d9bccc801b10b9f9195a3274c3e86665b40234dd2f777943cd36b3506096752",
+      "ruleset": "Rules/Media/Regions/JP.list"
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/non_ip/stream_kr.conf",
+      "active_rules": 4,
+      "source_sha256": "c657f71b31b53e8b4344d052fdaf4bd295ff5f8ca63ef8093251a63b712fae3c",
+      "ruleset": "Rules/Media/Regions/KR.list"
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/non_ip/stream_hk.conf",
+      "active_rules": 37,
+      "source_sha256": "2c1bce9c1cc8f47cc0b5e2b8a41a4c476622992ee3590355b272a1929cddaefe",
+      "ruleset": "Rules/Media/Regions/HK.list"
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/non_ip/stream_tw.conf",
+      "active_rules": 39,
+      "source_sha256": "244f5a011018f2c2ecedc6e8dc6a4637c4b224531719bd26fdafeac8d186ec16",
+      "ruleset": "Rules/Media/Regions/TW.list"
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Twitter/Twitter.list",
+      "active_rules": 33,
+      "source_sha256": "64c836f2431ca0d4728cc545bb74280ee50c886e346040012e6cdd2f3eee3f97",
+      "ruleset": "Rules/Social/X.list",
+      "selected_rules": 9,
+      "note": "Retained only for uncovered service domains, existing compatibility matchers, or existing IP ranges."
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Facebook/Facebook.list",
+      "active_rules": 570,
+      "source_sha256": "747563c96825bbd5f868be955543b0ca1979064e7b094f8aab08aafbce577c36",
+      "ruleset": "Rules/Social/Meta.list",
+      "selected_rules": 166,
+      "note": "Only uncovered Facebook domains, existing compatibility keywords, and unchanged IP/ASN entries retained."
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Instagram/Instagram.list",
+      "active_rules": 4,
+      "source_sha256": "65f28f9253b0dbb2a81485c788537896a0817766685e7bd91b2f90ec7aa19548",
+      "ruleset": "Rules/Social/Meta.list",
+      "selected_rules": 1,
+      "note": "Only the existing Instagram keyword is retained here; its three suffixes are shared with Facebook."
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Threads/Threads.list",
+      "active_rules": 1,
+      "source_sha256": "e9b86a51952a33ee50ad3b31dc98bcb09699bbeb4d21371762b1124cb0091e86",
+      "ruleset": null,
+      "disabled_reason": "Existing Threads suffix is maintained by Sukka Global."
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Discord/Discord.list",
+      "active_rules": 29,
+      "source_sha256": "3d18c8fe716de06891ba3d6c34dba254cb65138a10f79e1a1a0628b5237ecb2c",
+      "ruleset": "Rules/Social/Discord.list",
+      "selected_rules": 1,
+      "note": "Retained only for uncovered service domains, existing compatibility matchers, or existing IP ranges."
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/OneDrive/OneDrive.list",
+      "active_rules": 18,
+      "source_sha256": "c13255b88e542f92ce26a8cca4367adcea81f9f04e00a41d03dc4869caa070ea",
+      "ruleset": "Rules/Microsoft/OneDrive.list",
+      "selected_rules": 7,
+      "note": "Only uncovered domains and existing OneDrive keywords and process matchers are retained."
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/non_ip/microsoft.conf",
+      "active_rules": 84,
+      "source_sha256": "3de90401acbd7b9d4ea9cd4b81569ad719060530e7018a0ad5b4aa26d8341f76",
+      "ruleset": "Rules/Microsoft/Microsoft.list",
+      "derived_rulesets": [
+        {
+          "ruleset": "Rules/Microsoft/OneDrive.list",
+          "selection": "Original service suffixes covered by this upstream suffix set",
+          "selected_rules": 9
+        }
+      ]
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/GitHub/GitHub.list",
+      "active_rules": 31,
+      "source_sha256": "ced8ab0ecda5775d04ec8ee6a57b282181108565331a6a1d85e9a26fee25d79b",
+      "ruleset": "Rules/Services/GitHub.list",
+      "selected_rules": 3,
+      "note": "Retained only for uncovered service domains, existing compatibility matchers, or existing IP ranges."
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Speedtest/Speedtest.list",
+      "active_rules": 9,
+      "source_sha256": "d0f9a3b0befdfd209bf752b86e561094f7bb7e81d96e1df86c2ba585535ba755",
+      "ruleset": "Rules/Network/Speedtest.list"
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Riot/Riot.list",
+      "active_rules": 55,
+      "source_sha256": "ae276909536cb1c4d0296fe1151b06c6d6ca574cb0c0293d62ecf76613b73971",
+      "ruleset": null,
+      "disabled_reason": "Replaced by service-scoped Sukka and V2Fly domain rules."
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/non_ip/direct.conf",
+      "active_rules": 220,
+      "source_sha256": "4011fbeaae88692b9e54cc53ff7aa3c2f03fd22feba9ffb8aaf96f713c99aff9",
+      "ruleset": "Rules/Network/Mainland.list"
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/non_ip/domestic.conf",
+      "active_rules": 879,
+      "source_sha256": "2db55c064ee39f3dbde572d995939efb75e75444a8a8318618318d52747c709d",
+      "ruleset": "Rules/Network/Mainland.list",
+      "derived_rulesets": [
+        {
+          "ruleset": "Rules/Social/Weibo.list",
+          "selection": "Original service suffixes covered by this upstream suffix set",
+          "selected_rules": 3
+        },
+        {
+          "ruleset": "Rules/Social/Xiaohongshu.list",
+          "selection": "Original service suffixes covered by this upstream suffix set",
+          "selected_rules": 3
+        },
+        {
+          "ruleset": "Rules/Services/Tesla.list",
+          "selection": "Original service suffixes covered by this upstream suffix set",
+          "selected_rules": 2
+        },
+        {
+          "ruleset": "Rules/Social/WeChat.list",
+          "selection": "Original service domains covered by this upstream set",
+          "selected_rules": 20
+        },
+        {
+          "ruleset": "Rules/Media/Bilibili-CN.list",
+          "selection": "Original service domains covered by this upstream set",
+          "selected_rules": 15
+        }
+      ]
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/ChinaMax/ChinaMax.list",
+      "active_rules": 12698,
+      "source_sha256": "76e105405da7d57c53f783cbafa7f6bcf7e893df5934dc5da75f64085f7ccdbc",
+      "ruleset": "Rules/Network/ChinaCoverage.list",
+      "selected_rules": 12681,
+      "note": "Retained uncovered domains and unchanged keyword, client, IP and ASN matchers."
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Tesla/Tesla.list",
+      "active_rules": 12,
+      "source_sha256": "ae77caa54b5da2ff4356f0aea156e2c3a99e54b6bf4dd2a28a8b3af657d5602c",
+      "ruleset": "Rules/Services/Tesla.list",
+      "selected_rules": 2,
+      "note": "Only the two Tesla CDN suffixes uncovered by both sources are retained."
+    },
+    {
+      "kind": "DOMAIN-SET",
+      "url": "https://ruleset.skk.moe/List/domainset/cdn.conf",
+      "active_rules": 4704,
+      "source_sha256": "bcf2caac2ff73794e5e3e1fab48657281cf15620d6ecd4f6e856b06a5118986c",
+      "ruleset": "Rules/Network/CDN.domains"
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/non_ip/cdn.conf",
+      "active_rules": 86,
+      "source_sha256": "1c2ed9e3409a11d783f9320d7a5e6036bf35ac9e4d74c7bc9722d6db4977cd7a",
+      "ruleset": "Rules/Network/CDN.list"
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/non_ip/global_plus.conf",
+      "active_rules": 0,
+      "disabled_reason": "Upstream deprecated this file and merged it into non_ip/global.conf; snapshot has no active rules.",
+      "source_sha256": "7074c88fff7f47fd1b9aa33b2642dbce6a8e6654127792c5d26bbdc9d2fcac35",
+      "ruleset": null
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/non_ip/global.conf",
+      "active_rules": 1279,
+      "source_sha256": "3dabca55e62d6388ccd5a84d095d35ec05faf12e95446c3f38389307de350ad3",
+      "ruleset": "Rules/Network/Global.list",
+      "derived_rulesets": [
+        {
+          "ruleset": "Rules/Services/Riot.list",
+          "selection": "Original service suffixes covered by this upstream suffix set",
+          "selected_rules": 8
+        },
+        {
+          "ruleset": "Rules/Social/Discord.list",
+          "selection": "Original service suffixes covered by this upstream suffix set",
+          "selected_rules": 5
+        },
+        {
+          "ruleset": "Rules/Services/GitHub.list",
+          "selection": "Original service suffixes covered by this upstream suffix set",
+          "selected_rules": 19
+        },
+        {
+          "ruleset": "Rules/Social/X.list",
+          "selection": "Original service suffixes covered by this upstream suffix set",
+          "selected_rules": 11
+        },
+        {
+          "ruleset": "Rules/Social/Meta.list",
+          "selection": "Original Meta service suffixes covered by this upstream suffix set; shared Instagram domains counted only once.",
+          "selected_rules": 25
+        },
+        {
+          "ruleset": "Rules/Media/Emby.list",
+          "selection": "Original Emby host rules covered by the upstream Global suffix set",
+          "selected_rules": 3
+        }
+      ]
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/ip/neteasemusic.conf",
+      "active_rules": 18,
+      "source_sha256": "24e5efe6876a25de125647b3ea799a0561df4fceef881e3c2156f475ceb45064",
+      "ruleset": "Rules/Media/NetEaseMusic-IP.list"
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/ip/stream_us.conf",
+      "active_rules": 1,
+      "disabled_reason": "All active entries are already matched by the earlier same-policy non_ip/stream_us.conf.",
+      "source_sha256": "a9fb3a68f03af515a3b6d1ede0ef9ebae9d4f2f646ca3b8565fcee051363994a",
+      "ruleset": null
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/ip/stream_eu.conf",
+      "active_rules": 1,
+      "disabled_reason": "All active entries are already matched by the earlier same-policy non_ip/stream_eu.conf.",
+      "source_sha256": "ada9df385dcc759afbb4fa98092616dee5eec2eac55f27218a380ba9ea7bfdcc",
+      "ruleset": null
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/ip/stream_jp.conf",
+      "active_rules": 1,
+      "disabled_reason": "All active entries are already matched by the earlier same-policy non_ip/stream_jp.conf.",
+      "source_sha256": "30ce1477c8151051a3fee6356af13b7cb37bd2d9224e197b47452c716fb9178c",
+      "ruleset": null
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/ip/stream_kr.conf",
+      "active_rules": 1,
+      "disabled_reason": "All active entries are already matched by the earlier same-policy non_ip/stream_kr.conf.",
+      "source_sha256": "e97cd992d3e4a89604547d98bb7808a10dd2b7fd0c465a8d6468685f75af1e20",
+      "ruleset": null
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/ip/stream_hk.conf",
+      "active_rules": 1,
+      "disabled_reason": "All active entries are already matched by the earlier same-policy non_ip/stream_hk.conf.",
+      "source_sha256": "a5dd25cb5bf6f063c216c31f813912134a70b752d24f803ff54a7974414364d3",
+      "ruleset": null
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/ip/stream_tw.conf",
+      "active_rules": 1,
+      "disabled_reason": "All active entries are already matched by the earlier same-policy non_ip/stream_tw.conf.",
+      "source_sha256": "5a9627fd8e63b5f097c446dd3eecb10ec7e8c0a1a436561bb592befffc2cb85d",
+      "ruleset": null
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/ip/telegram.conf",
+      "active_rules": 15,
+      "source_sha256": "3c1ad41b409d0e7f1192bd9a2e6b5145592ce32fcf541a421aee28fed6d40abf",
+      "ruleset": "Rules/Media/Telegram-IP.list"
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/ip/telegram_asn.conf",
+      "active_rules": 6,
+      "source_sha256": "1c2a574b369dd7d7762e0c196983c9c45f2b666f17209474c46d0577aec4e298",
+      "ruleset": "Rules/Media/Telegram-ASN.list"
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/ip/domestic.conf",
+      "active_rules": 3,
+      "source_sha256": "e15e2f9dfb28db74a41fac84745b1cd726311131d9a54c2b3ff95db0e1110a77",
+      "ruleset": "Rules/Network/Mainland-IP.list"
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/main/ruleset/ASN.China.list",
+      "active_rules": 5076,
+      "source_sha256": "50f106604b9da0b0adc3f17f0d004dd129684ae95811ac29f13471332c8bcafa",
+      "ruleset": "Rules/Network/Mainland-ASN.list"
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/non_ip/apple_services.conf",
+      "active_rules": 26,
+      "source_sha256": "b667482fb6d54a362d366f64c8cbc7156666e86a6c3d4e78ebd5d902bfd049a9",
+      "ruleset": "Rules/Apple/Apple.list"
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/ip/apple_services.conf",
+      "active_rules": 11,
+      "source_sha256": "d0b84d31025e401ae95ad1a3a880f80ad3a38d2f1bc568a8b7f45f33ff92bb87",
+      "ruleset": "Rules/Apple/Apple.list"
+    },
+    {
+      "kind": "DOMAIN-SET",
+      "url": "https://ruleset.skk.moe/List/domainset/speedtest.conf",
+      "active_rules": 3567,
+      "source_sha256": "05cb275fdff0592bcd3491de7928c5697a9a3283efb563e54c124012e496a0ae",
+      "ruleset": "Rules/Network/Speedtest.domains"
+    },
+    {
+      "kind": "RULE-SET",
+      "source_format": "v2fly-domain-list",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/20261212083538/data/xiaohongshu",
+      "active_rules": 11,
+      "source_sha256": "c02829a3660e6ddcc24e53a86b33735accf42613d493757564b59d217a06065d",
+      "ruleset": "Rules/Social/Xiaohongshu.list",
+      "selected_rules": 1
+    },
+    {
+      "kind": "RULE-SET",
+      "source_format": "v2fly-domain-list",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/20261212083538/data/riot",
+      "active_rules": 54,
+      "source_sha256": "dfb24a51ffd53f300e3c0d1449d4127e0afac0beb7a5b480353470e5cb4720d3",
+      "ruleset": "Rules/Services/Riot.list",
+      "selected_rules": 47
+    },
+    {
+      "kind": "RULE-SET",
+      "source_format": "v2fly-domain-list",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/20261212083538/data/discord",
+      "active_rules": 28,
+      "source_sha256": "6e57668fe3c87895036e1b35ce7110ea1872c41850e1e92258dc20517e3d6dc5",
+      "ruleset": "Rules/Social/Discord.list",
+      "selected_rules": 23
+    },
+    {
+      "kind": "RULE-SET",
+      "source_format": "v2fly-domain-list",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/20261212083538/data/github",
+      "active_rules": 58,
+      "source_sha256": "549a8bf61fd4a673a59e0a0f8794e66e5228d6a8bc759c6f4888a287e728ccc2",
+      "ruleset": "Rules/Services/GitHub.list",
+      "selected_rules": 9
+    },
+    {
+      "kind": "RULE-SET",
+      "source_format": "v2fly-domain-list",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/20261212083538/data/twitter",
+      "active_rules": 24,
+      "source_sha256": "05fee908ab80f262be5f603b24d3bdaa60aee1005ccc1cec988bab9236061116",
+      "ruleset": "Rules/Social/X.list",
+      "selected_rules": 13
+    },
+    {
+      "kind": "RULE-SET",
+      "source_format": "v2fly-domain-list",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/20261212083538/data/facebook",
+      "active_rules": 397,
+      "source_sha256": "bd860c04a95c82afa1aa86c166a50eb561a952c6915257f941fa6d58a0431da9",
+      "ruleset": "Rules/Social/Meta.list",
+      "selected_rules": 380
+    },
+    {
+      "kind": "RULE-SET",
+      "source_format": "v2fly-domain-list",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/20261212083538/data/onedrive",
+      "active_rules": 11,
+      "source_sha256": "373014cf0257b6cd16580226da0c92c76b996257ad1b0b98949694d94f0bfa96",
+      "ruleset": "Rules/Microsoft/OneDrive.list",
+      "selected_rules": 2
+    },
+    {
+      "kind": "RULE-SET",
+      "source_format": "v2fly-domain-list",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/20261212083538/data/tesla",
+      "active_rules": 11,
+      "source_sha256": "5bd656d62c1642dea0c96597499d53448cf6e749c001d1bc84c7773ddccba158",
+      "ruleset": "Rules/Services/Tesla.list",
+      "selected_rules": 8
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/non_ip/stream.conf",
+      "active_rules": 336,
+      "source_sha256": "0a4b1e5d25f198831865c1f4d278f94e83a495c3da361230e458ac7bfc45f18a",
+      "ruleset": null,
+      "note": "Selected service-domain coverage only; the combined stream set is not linked to a dedicated policy.",
+      "derived_rulesets": [
+        {
+          "ruleset": "Rules/Media/Disney/Streaming.list",
+          "selection": "Original service domains covered by this combined upstream stream set",
+          "selected_rules": 5
+        },
+        {
+          "ruleset": "Rules/Media/Netflix/Streaming.list",
+          "selection": "Original service domains covered by this combined upstream stream set",
+          "selected_rules": 11
+        }
+      ]
+    },
+    {
+      "kind": "RULE-SET",
+      "source_format": "v2fly-domain-list",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/20261212083538/data/disney",
+      "active_rules": 145,
+      "source_sha256": "6b23c2d4b9a0cfa1939139ac2ba14295416153943c05d1869d691d3750f6777c",
+      "ruleset": "Rules/Media/Disney/Streaming.list",
+      "selected_rules": 151,
+      "included_sources": [
+        {
+          "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/20261212083538/data/abc",
+          "source_sha256": "02ed5d8d8c36b60c3b305f8ebc0fdbb5b5651e3e485e257eeb4cb09837584688",
+          "selected_rules": 4
+        },
+        {
+          "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/20261212083538/data/bamtech",
+          "source_sha256": "2843f3fbb363384ccea3b181e5a83a42dcea0265e5ce83c926c7602dce249477",
+          "selected_rules": 1
+        },
+        {
+          "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/20261212083538/data/espn",
+          "source_sha256": "a7c43b6e8e391d427d4b3295d52a10e028d1ffd5c2aca4382c349c89b614ba9b",
+          "selected_rules": 8
+        },
+        {
+          "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/20261212083538/data/hotstar",
+          "source_sha256": "866aa510b852222fce27af7dcdba0c8f9e5ad7d057d997e2639b8cbbfe94f36f",
+          "selected_rules": 5
+        },
+        {
+          "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/20261212083538/data/marvel",
+          "source_sha256": "2a61430d0727160f04630640e8258926253db9e329b5b3b126c465fe5b56f7c6",
+          "selected_rules": 10
+        },
+        {
+          "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/20261212083538/data/nationalgeographic",
+          "source_sha256": "9208d4d8ebabcb587620670a8e6b786540e8a0151d0e8636b8e7824954f929fb",
+          "selected_rules": 4
+        },
+        {
+          "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/20261212083538/data/starplus",
+          "source_sha256": "7cc2be782bb9d7e27547d2c4aca9f417f62b0b8cb8a12425122b43ff79a32427",
+          "selected_rules": 2
+        }
+      ]
+    },
+    {
+      "kind": "RULE-SET",
+      "source_format": "v2fly-domain-list",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/20261212083538/data/netflix",
+      "active_rules": 28,
+      "source_sha256": "fbcf90283b3c3482e2178d450793219f9592ea60b2dfa3d16a7a9d40074aa284",
+      "ruleset": "Rules/Media/Netflix/Streaming.list",
+      "selected_rules": 14
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/non_ip/stream_biliintl.conf",
+      "active_rules": 7,
+      "source_sha256": "a1a01421c7a697b9bc545d058171139daadfa58554d86c164f97fa5f1a92e34c",
+      "ruleset": "Rules/Media/Bilibili-Intl.list",
+      "note": "Imported only covered international domains; excludes the source marker and process entry.",
+      "derived_rulesets": [
+        {
+          "ruleset": "Rules/Media/Bilibili-Intl.list",
+          "selection": "Four original international domains and an exact host already covered by the legacy suffix",
+          "selected_rules": 5
+        }
+      ]
+    },
+    {
+      "kind": "RULE-SET",
+      "source_format": "v2fly-domain-list",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/20261212083538/data/tencent",
+      "active_rules": 146,
+      "source_sha256": "ced1c622b5070b615e23155dc244a6ecfdf32a99360932c5ca0524be1879f0f4",
+      "ruleset": null,
+      "derived_rulesets": [
+        {
+          "ruleset": "Rules/Social/WeChat.list",
+          "selected_rules": 5
+        }
+      ]
+    },
+    {
+      "kind": "RULE-SET",
+      "source_format": "v2fly-domain-list",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/20261212083538/data/bilibili",
+      "active_rules": 35,
+      "source_sha256": "dbe560654836a368cf5c36ed3962f5fe983f07d0f160aa8ca7e48f63cbec527b",
+      "ruleset": null,
+      "derived_rulesets": [
+        {
+          "ruleset": "Rules/Media/Bilibili-CN.list",
+          "selected_rules": 30,
+          "included_sources": [
+            {
+              "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/20261212083538/data/bilibili-cdn",
+              "source_sha256": "13f3606396902e6b405afb3c8741ef3a1b574845f366a9181645acb57e60565d",
+              "selected_rules": 7
+            },
+            {
+              "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/20261212083538/data/bilibili-game",
+              "source_sha256": "938c52a281731fde2d74020d6d5dc4a69cae004a0bac53705fc5dac4a093dd0b",
+              "selected_rules": 4
+            }
+          ]
+        },
+        {
+          "ruleset": "Rules/Media/Bilibili-Intl.list",
+          "selected_rules": 1
+        }
+      ]
+    },
+    {
+      "kind": "RULE-SET",
+      "source_format": "v2fly-domain-list",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/20261212083538/data/category-emby",
+      "active_rules": 83,
+      "source_sha256": "d1fabfcdeb778a6943926a6b33938c6d6d84567d8db127cf35e160be35933a95",
+      "ruleset": "Rules/Media/Emby.list",
+      "selected_rules": 2
+    },
+    {
+      "kind": "RULE-SET",
+      "source_format": "v2fly-domain-list",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/20261212083538/data/geolocation-cn",
+      "active_rules": 1918,
+      "source_sha256": "f85062eaa30eeda815d0e0491bf811d05fcbb1c27a23aa8600dc6a1d22b90ca7",
+      "ruleset": "Rules/Network/ChinaCoverage.list",
+      "selected_rules": 17,
+      "included_sources": [
+        {
+          "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/20261212083538/data/alibaba",
+          "source_sha256": "aa9b99855ef5a7fc92d51d4429575656a2f84362a0fa8a2ad771f533539bccc9",
+          "selected_rules": 4
+        },
+        {
+          "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/20261212083538/data/baidu",
+          "source_sha256": "013199f456d620e9da5a77681a29f2be37168676633ae0030b074fe9a607b7be",
+          "selected_rules": 1
+        },
+        {
+          "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/20261212083538/data/chinaunicom",
+          "source_sha256": "13f76ff8b59949b10b0695b59e5dc0c198f8a3563a51e40440cefe21562d04c1",
+          "selected_rules": 2
+        },
+        {
+          "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/20261212083538/data/citic",
+          "source_sha256": "36a5741671a403904e1ff3b330aac090dee07c43ad2fe14344500713dba43733",
+          "selected_rules": 2
+        },
+        {
+          "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/20261212083538/data/icbc",
+          "source_sha256": "fef8089f0352223e461d4eca3ec27bcc1d94d0183df512573daa83e8401f21af",
+          "selected_rules": 1
+        },
+        {
+          "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/20261212083538/data/qihoo360",
+          "source_sha256": "e2e4447d8d41e3ad4c876fc2755a8f46ffd979b53be3bbba1c776f89dcdb4ee7",
+          "selected_rules": 3
+        },
+        {
+          "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/20261212083538/data/sina",
+          "source_sha256": "fbed35750f9254d4be8a580d27a0027be90fa131459523ce220635e638f9971f",
+          "selected_rules": 3
+        },
+        {
+          "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/20261212083538/data/sohu",
+          "source_sha256": "e8351b2d89cffe55850afdac7f7d8383e9fc0748006741f6d3efaa1de8897e85",
+          "selected_rules": 1
+        }
+      ]
+    },
+    {
+      "kind": "DOMAIN-SET",
+      "url": "https://ruleset.skk.moe/List/domainset/download.conf",
+      "active_rules": 1972,
+      "source_sha256": "ed66d3d951ab9294b0a29ebf6af7a0034d7362353b4acfd0ea870155c3e1dd14",
+      "ruleset": "Rules/Network/Compatibility.list",
+      "selected_rules": 3,
+      "edition_review_date": "2026-12-14",
+      "license": "AGPL-3.0",
+      "selected_source_entries": [
+        "dl.google.com",
+        "dl.l.google.com",
+        "update.googleapis.com"
+      ],
+      "source_last_updated": "2026-12-08T07:34:27.372Z"
+    },
+    {
+      "kind": "DOMAIN-SET",
+      "url": "https://ruleset.skk.moe/List/domainset/cdn.conf",
+      "active_rules": 4704,
+      "source_sha256": "bcf2caac2ff73794e5e3e1fab48657281cf15620d6ecd4f6e856b06a5118986c",
+      "ruleset": "Rules/Media/TikTok/Streaming.list",
+      "selected_rules": 2,
+      "edition_review_date": "2026-12-14",
+      "license": "AGPL-3.0",
+      "selected_source_entries": [
+        ".ibyteimg.com",
+        ".tiktokcdn.com"
+      ],
+      "derived_rulesets": [
+        {
+          "ruleset": "Rules/Media/TikTok.list",
+          "selected_rules": 2
+        }
+      ],
+      "source_last_updated": "2026-12-05T16:16:06.338Z"
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/non_ip/stream.conf",
+      "active_rules": 336,
+      "source_sha256": "0a4b1e5d25f198831865c1f4d278f94e83a495c3da361230e458ac7bfc45f18a",
+      "ruleset": "Rules/Media/TikTok/Streaming.list",
+      "selected_rules": 9,
+      "edition_review_date": "2026-12-14",
+      "license": "AGPL-3.0",
+      "selected_source_entries": [
+        "DOMAIN-KEYWORD,-tiktokcdn-com",
+        "DOMAIN-SUFFIX,byteoversea.com",
+        "DOMAIN-SUFFIX,ibytedtos.com",
+        "DOMAIN-SUFFIX,ipstatp.com",
+        "DOMAIN-SUFFIX,muscdn.com",
+        "DOMAIN-SUFFIX,musical.ly",
+        "DOMAIN-SUFFIX,tik-tokapi.com",
+        "DOMAIN-SUFFIX,tiktok.com",
+        "DOMAIN-SUFFIX,tiktokv.com"
+      ],
+      "derived_rulesets": [
+        {
+          "ruleset": "Rules/Media/TikTok.list",
+          "selected_rules": 9
+        }
+      ],
+      "source_last_updated": "2026-11-30T09:44:05.577Z"
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/20261212083538/data/google",
+      "active_rules": 662,
+      "source_sha256": "6266f042ca599994c8efc31d4726898b67fbc3f54ce0666184b8aa4b2855ef04",
+      "ruleset": "Rules/Network/Compatibility.list",
+      "selected_rules": 1,
+      "edition_review_date": "2026-12-14",
+      "license": "MIT",
+      "selected_source_entries": [
+        "full:clientservices.googleapis.com"
+      ]
+    },
+    {
+      "kind": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/20261212083538/data/tiktok",
+      "active_rules": 40,
+      "source_sha256": "79786b1f5992e57fa73695805e1994cec4cd91a4b8ca277318079e813a4a6396",
+      "ruleset": "Rules/Media/TikTok/Streaming.list",
+      "selected_rules": 1,
+      "edition_review_date": "2026-12-14",
+      "license": "MIT",
+      "selected_source_entries": [
+        "full:p16-tiktokcdn-com.akamaized.net"
+      ],
+      "derived_rulesets": [
+        {
+          "ruleset": "Rules/Media/TikTok.list",
+          "selected_rules": 1
+        }
+      ]
+    }
+  ]
+}

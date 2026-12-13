@@ -1,0 +1,202 @@
+# Misc
+DOMAIN-SUFFIX,imgur.com
+DOMAIN-SUFFIX,droplr.com
+DOMAIN-SUFFIX,tiktokv.com
+DOMAIN-SUFFIX,tumblr.com
+DOMAIN-SUFFIX,amplitude.com
+DOMAIN-SUFFIX,instapaper.com
+DOMAIN-SUFFIX,xteko.com
+DOMAIN-SUFFIX,feedly.com
+DOMAIN-SUFFIX,nssurge.com
+DOMAIN-SUFFIX,giphy.com
+DOMAIN-SUFFIX,bbc.com
+DOMAIN-SUFFIX,pexels.com
+DOMAIN-SUFFIX,imdb.com
+DOMAIN-SUFFIX,gfycat.com
+DOMAIN-SUFFIX,v2ex.com
+DOMAIN-SUFFIX,ampproject.org
+DOMAIN-SUFFIX,crashlytics.com
+DOMAIN-SUFFIX,maxmind.com
+DOMAIN-SUFFIX,alfredapp.com
+DOMAIN-SUFFIX,visualstudio.com
+DOMAIN-SUFFIX,1password.com
+DOMAIN-SUFFIX,resilio.com
+DOMAIN-SUFFIX,agilebits.com
+DOMAIN-SUFFIX,smallpdf.com
+DOMAIN-SUFFIX,wacom.com
+DOMAIN-SUFFIX,culturedcode.com
+DOMAIN-SUFFIX,paddle.com
+DOMAIN-SUFFIX,www.onenote.com
+DOMAIN-SUFFIX,istatmenus.app
+DOMAIN-SUFFIX,sessions.bugsnag.com
+DOMAIN-SUFFIX,letsencrypt.org
+DOMAIN-SUFFIX,eltima.com
+DOMAIN-SUFFIX,lencr.org
+DOMAIN-SUFFIX,firebaseio.com
+DOMAIN-SUFFIX,digitalcertvalidation.com
+DOMAIN-SUFFIX,mixpanel.com
+DOMAIN-SUFFIX,panic.com
+DOMAIN-SUFFIX,jetbrains.com
+DOMAIN-SUFFIX,notion.so
+DOMAIN-SUFFIX,bear.app
+DOMAIN-SUFFIX,ifixit.com
+
+AND,((DOMAIN-KEYWORD,wiki), (DOMAIN-SUFFIX,org))
+AND,((DOMAIN-KEYWORD,amazon), (DOMAIN-SUFFIX,com))
+AND,((DOMAIN-KEYWORD,dropbox), (DOMAIN-SUFFIX,com))
+
+# GitHub
+DOMAIN-SUFFIX,github.com
+DOMAIN-SUFFIX,githubassets.com
+DOMAIN-SUFFIX,githubusercontent.com
+DOMAIN-SUFFIX,githubstatus.com
+
+# Facebook
+DOMAIN-SUFFIX,fb.me
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,fbsbx.com
+DOMAIN-SUFFIX,facebook.net
+DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,instagram.com
+DOMAIN-SUFFIX,cdninstagram.com
+DOMAIN-SUFFIX,messenger.com
+DOMAIN-SUFFIX,oculus.com
+DOMAIN-SUFFIX,oculuscdn.com
+DOMAIN-SUFFIX,whatsapp.com
+DOMAIN-SUFFIX,whatsapp.net
+
+# Microsoft
+USER-AGENT,OneDrive*
+USER-AGENT,OneDriveiOSApp*
+DOMAIN,onedrive.live.com
+DOMAIN-KEYWORD,onedrive
+DOMAIN-SUFFIX,azure.com
+DOMAIN-SUFFIX,fabric.io
+DOMAIN-SUFFIX,files.1drv.com
+DOMAIN-SUFFIX,hotmail.com
+DOMAIN-SUFFIX,live.com
+DOMAIN-SUFFIX,live.net
+DOMAIN-SUFFIX,livefilestore.com
+DOMAIN-SUFFIX,mesh.com
+DOMAIN-SUFFIX,microsoft.com
+DOMAIN-SUFFIX,microsoftonline.com
+DOMAIN-SUFFIX,microsoft-tst.com
+DOMAIN-SUFFIX,msn.com
+DOMAIN-SUFFIX,office.com
+DOMAIN-SUFFIX,office.net
+DOMAIN-SUFFIX,onedrive.com
+DOMAIN-SUFFIX,outlook.com
+DOMAIN-SUFFIX,p.sfx.ms
+DOMAIN-SUFFIX,s-microsoft.com
+DOMAIN-SUFFIX,sharepoint.com
+DOMAIN-SUFFIX,skype.com
+DOMAIN-SUFFIX,spoprod-a.akamaihd.net
+DOMAIN-SUFFIX,storage.msn.com
+DOMAIN-SUFFIX,linkedin.com
+DOMAIN-SUFFIX,office365.com
+
+# Line
+DOMAIN-SUFFIX,line.me
+DOMAIN-SUFFIX,line-scdn.net
+DOMAIN-SUFFIX,line-apps.com
+
+# Reddit
+DOMAIN-SUFFIX,redd.it
+DOMAIN-SUFFIX,reddit.com
+DOMAIN-SUFFIX,redditmedia.com
+DOMAIN-SUFFIX,redditstatic.com
+
+# Yahoo
+DOMAIN-SUFFIX,yimg.com
+DOMAIN-SUFFIX,yahoo.com
+
+# Slack
+DOMAIN-SUFFIX,slack.com
+DOMAIN-SUFFIX,slack-edge.com
+DOMAIN-SUFFIX,slack-msgs.com
+
+# Pinterest
+DOMAIN-SUFFIX,pinimg.com
+DOMAIN-SUFFIX,pinterest.com
+
+# Zendesk
+DOMAIN-SUFFIX,zendesk.com
+DOMAIN-SUFFIX,zdassets.com
+
+# Trello
+DOMAIN-SUFFIX,trello.com
+DOMAIN-SUFFIX,trellocdn.com
+
+# Twitch
+DOMAIN-SUFFIX,twitch.tv
+DOMAIN-SUFFIX,jtvnw.net
+DOMAIN-SUFFIX,ttvnw.net
+DOMAIN-SUFFIX,twitchsvc.net
+
+# Twitter
+DOMAIN-SUFFIX,twimg.com
+DOMAIN-SUFFIX,twitter.com
+
+# Telegram
+DOMAIN-SUFFIX,t.me
+DOMAIN-SUFFIX,tdesktop.com
+DOMAIN-SUFFIX,telegra.ph
+DOMAIN-SUFFIX,telegram.me
+DOMAIN-SUFFIX,telegram.org
+DOMAIN-SUFFIX,telesco.pe
+IP-CIDR,91.108.4.0/22,no-resolve
+IP-CIDR,91.108.8.0/22,no-resolve
+IP-CIDR,91.108.12.0/22,no-resolve
+IP-CIDR,91.108.16.0/22,no-resolve
+IP-CIDR,91.108.56.0/22,no-resolve
+IP-CIDR,149.154.160.0/20,no-resolve
+IP-CIDR6,2001:b28:f23d::/48,no-resolve
+IP-CIDR6,2001:b28:f23f::/48,no-resolve
+IP-CIDR6,2001:67c:4e8::/48,no-resolve
+
+# Snapchat
+DOMAIN-SUFFIX,snapchat.com
+DOMAIN-SUFFIX,sc-static.net
+
+# CNN
+DOMAIN-SUFFIX,cnn.io
+DOMAIN-SUFFIX,cnn.com
+
+# Google
+DOMAIN-SUFFIX,appspot.com
+DOMAIN-SUFFIX,blogger.com
+DOMAIN-SUFFIX,blogspot.com
+DOMAIN-SUFFIX,gmail.com
+DOMAIN-SUFFIX,goo.gl
+DOMAIN-SUFFIX,goog
+DOMAIN-SUFFIX,google.com
+DOMAIN-SUFFIX,google.dev
+DOMAIN-SUFFIX,googleapis.com
+DOMAIN-SUFFIX,googleusercontent.com
+DOMAIN-SUFFIX,gstatic.com
+DOMAIN-SUFFIX,gvt2.com
+
+# NYTimes
+DOMAIN-SUFFIX,nyt.com
+DOMAIN-SUFFIX,nytcn.me
+DOMAIN-SUFFIX,nytimes.com
+
+# Custom
+DOMAIN-SUFFIX,zoho.com
+DOMAIN-SUFFIX,discord.gg
+DOMAIN-SUFFIX,craft.do
+DOMAIN-SUFFIX,zohowebstatic.com
+DOMAIN-SUFFIX,zohocdn.com
+DOMAIN-SUFFIX,zohostatic.com
+DOMAIN-SUFFIX,poe.com
+DOMAIN-SUFFIX,booking.com
+
+# FINAL
+AND,((IP-CIDR,0.0.0.0/0,no-resolve), (NOT,((GEOIP,CN))))
+AND,((IP-CIDR6,::/0,no-resolve), (NOT,((GEOIP,CN))))
+
+# User-Agent
+AND,((USER-AGENT,Reeder*), (NOT,((GEOIP,CN))))
+AND,((USER-AGENT,Mozilla*), (NOT,((GEOIP,CN))))
+AND,((USER-AGENT,*Safari*), (NOT,((GEOIP,CN))))
+AND,((USER-AGENT,*Networking*), (NOT,((GEOIP,CN))))
